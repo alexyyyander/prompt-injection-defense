@@ -4,7 +4,7 @@
 > Novel reports require explicit consent, redaction, and maintainer review. File an issue at:
 > https://github.com/alexyyyander/prompt-injection-defense/issues
 
-Last updated: 2026-11-30 18:06 UTC  
+Last updated: 2026-12-02 00:57 UTC  
 Total approved patterns: 0
 
 ---
